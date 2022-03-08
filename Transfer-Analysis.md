@@ -6,6 +6,7 @@ When we reach the transfer method via serverTick, the local hopper will have a l
 
 ## Full run-down
 
+```
 TICK -> IF insert() OR extract() set THIS cooldown 8
 
 insert() AND extract() AND transfer() ALL call private transfer()
@@ -24,6 +25,7 @@ successful hopper -> hopper item movement IN tick() via insertAndExtract():
 successful hopper -> hopper item movement OUTSIDE tick() via transfer() OR either public extract():
   INSERT:   NEVER set FROM cooldown,     IFF TO was EMPTY (IF TO ticked as recently as FROM, set TO cooldown 7;  ELSE set TO cooldown 8)
   EXTRACT:  NEVER set FROM cooldown,     IFF TO was EMPTY (IF TO ticked as recently as FROM, set TO cooldown 7;  ELSE set TO cooldown 8)
+```
 
 Practically speaking we only care about in-tick movement, so:
 * If you pull an item from something, set your own cooldown to 8.
