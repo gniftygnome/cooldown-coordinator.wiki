@@ -28,6 +28,6 @@ successful hopper -> hopper item movement OUTSIDE tick() via transfer() OR eithe
 ```
 
 Practically speaking we only care about in-tick movement, so:
-* If you pull an item from something, set your own cooldown to 8.
-* If you push an item to something, set your own cooldown to 8 and notify the destination if it was previously empty.
+* If you pull an item from something, set your own cooldown to (your default cooldown).
+* If you push an item to something, set your own cooldown to (your default cooldown) and notify the destination if it was previously empty.
 * When notified, compare your last tick time to world.getTime() and if your last tick time is as recent, set your cooldown to (your default cooldown - 1), otherwise set it to (your default cooldown).
