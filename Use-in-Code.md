@@ -36,6 +36,11 @@ public class MyEntity extends LockableContainerBlockEntity implements Inventory,
 Call the CooldownCoordinator.notify method when you have pushed an item to another inventory AND that inventory was previously empty.  For example:
 
 ```java
+import net.gnomecraft.cooldowncoordinator.*;
+
+public class MyEntity extends LockableContainerBlockEntity implements Inventory, CoordinatedCooldown {
+    // [...]
+
     // Fabric transfer API implementation; uses coordinated cooldown notification.
     private boolean push(World world, BlockPos pos, BlockState state, MyEntity entity) {
         Direction facing = state.get(MyBlock.FACING);
@@ -57,5 +62,5 @@ Call the CooldownCoordinator.notify method when you have pushed an item to anoth
 
         return false;
     }
-
+}
 ```
