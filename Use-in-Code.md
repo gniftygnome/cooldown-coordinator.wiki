@@ -33,7 +33,7 @@ public class MyEntity extends LockableContainerBlockEntity implements Inventory,
 
 ## Call the CooldownCoordinator.notify method when you should
 
-Call the CooldownCoordinator.notify method when you have pushed an item to another inventory AND that inventory was previously empty.  For example:
+Call the CooldownCoordinator.notify method when you have pushed an item to another inventory AND that inventory was previously empty.  This will deliver a notification to the block entity you pushed the item to.  For example:
 
 ```java
 import net.gnomecraft.cooldowncoordinator.*;
