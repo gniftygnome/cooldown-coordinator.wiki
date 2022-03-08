@@ -40,7 +40,7 @@ HopperBlockEntity.transfer:  (the one transfer implementation we care about)
             // if either of the above moved anything, AND the target is a HopperBlockEntity AND the target is not disabled:
                 // set k to 0
                 // if the source is also a HopperBlockEntity:
-                    // if the target's lastTickTime is >= the source's lastTickTime (see discussion below):
+                    // if the target's lastTickTime is >= the source's lastTickTime (see [[Transfer Analysis]]):
                         // set k to 1
                 // set the target's transferCooldown to (8 - k)  <------------------- DESTINATION COOLDOWN (k is 0 or 1)
             // if either of the above moved anything:
