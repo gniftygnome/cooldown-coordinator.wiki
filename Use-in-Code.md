@@ -64,3 +64,7 @@ public class MyEntity extends LockableContainerBlockEntity implements Inventory,
     }
 }
 ```
+
+## Set your own cooldown when you push or pull an item.
+
+Vanilla behavior is to set its own transferCooldown to 8 ticks (4 redstone ticks) whenever an item-transferring block entity pushes or pulls an item.  This library is designed to allow participants to select other cooldown durations than 8 ticks.  Fundamentally, this may cause strange interactions with other members of the item transfer network, but that is up to you (and who knows, maybe it is useful).
