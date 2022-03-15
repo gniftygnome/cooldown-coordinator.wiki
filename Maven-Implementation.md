@@ -1,5 +1,5 @@
 
-I haven't published anywhere else yet so for now, you can do either of:
+I ~~haven't published anywhere else yet~~ so for now, you can do either of:
 * Download the jar from from github [Releases](https://github.com/gniftygnome/cooldown-coordinator/releases) and install it locally.
 * Configure your project to download from github [Packages](https://github.com/gniftygnome?tab=packages&repo_name=cooldown-coordinator):
 
