@@ -55,6 +55,9 @@ public class MyEntity extends LockableContainerBlockEntity implements Inventory,
                 if (targetEmpty) {
                     CooldownCoordinator.notify(targetEntity);
                 }
+                if (targetEntity != null) {
+                    targetEntity.markDirty();
+                }
 
                 return true;
             }
