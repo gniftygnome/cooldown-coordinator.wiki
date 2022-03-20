@@ -25,5 +25,3 @@ dependencies {
     modImplementation "net.gnomecraft:cooldown-coordinator:0.1.0"
 }
 ```
-
-A
