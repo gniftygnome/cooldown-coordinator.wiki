@@ -22,6 +22,6 @@ repositories {
 dependencies {
     [...]
 
-    modImplementation "net.gnomecraft:cooldown-coordinator:0.1.0"
+    modImplementation "net.gnomecraft:cooldown-coordinator:0.2.1"
 }
 ```
