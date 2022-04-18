@@ -37,7 +37,7 @@ dependencies {
     [...]
 
     // Include Cooldown Coordinator 0.3.0 via cursemaven
-    include(modImplementation("curse.maven:cooldown-coordinator-594072:3757479"))
+    modImplementation "curse.maven:cooldown-coordinator-594072:3757479"
 }
 ```
 
