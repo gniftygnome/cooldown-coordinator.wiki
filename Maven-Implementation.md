@@ -1,7 +1,38 @@
 
-I haven't published anywhere else yet (CurseForge's maven implementation is incomprehensible to me) but for now, you can do either of:
-* Download the jar from from github [Releases](https://github.com/gniftygnome/cooldown-coordinator/releases) and install it locally.
-* Configure your project to download from github [Packages](https://github.com/gniftygnome?tab=packages&repo_name=cooldown-coordinator):
+I haven't published to a proper maven repository yet but for now, you can do any of:
+1. Download the jar from from github [Releases](https://github.com/gniftygnome/cooldown-coordinator/releases) and install it locally.
+2. Use the Cursemaven plugin to fetch from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/cooldown-coordinator/files).
+3. Configure your project to download from github [Packages](https://github.com/gniftygnome?tab=packages&repo_name=cooldown-coordinator):
+
+## (2) Cursemaven Plugin
+
+Edit your build.grade and set the following (pick an ID from the table below for the last component):
+| Version | Curseforge ID |
+| 0.1.0 | 3694114 |
+| 0.2.0 | 3695804 |
+| 0.2.1 | 3697367 |
+| 0.3.0 | 3757479 |
+
+```
+repositories {
+    [...]
+    maven {
+        url "https://www.cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+}
+
+dependencies {
+    [...]
+
+    // Include Cooldown Coordinator 0.3.0 via cursemaven
+    include(modImplementation("curse.maven:cooldown-coordinator-594072:3757479"))
+}
+```
+
+## (3) Github Packages
 
 Edit your build.gradle and set the following:
 
@@ -22,6 +53,6 @@ repositories {
 dependencies {
     [...]
 
-    modImplementation "net.gnomecraft:cooldown-coordinator:0.2.1"
+    modImplementation "net.gnomecraft:cooldown-coordinator:0.3.0"
 }
 ```
