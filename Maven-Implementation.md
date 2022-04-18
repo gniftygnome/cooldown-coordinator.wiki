@@ -8,6 +8,7 @@ I haven't published to a proper maven repository yet but for now, you can do any
 
 Edit your build.grade and set the following (pick an ID from the table below for the last component):
 | Version | Curseforge ID |
+| ----- | ------- |
 | 0.1.0 | 3694114 |
 | 0.2.0 | 3695804 |
 | 0.2.1 | 3697367 |
