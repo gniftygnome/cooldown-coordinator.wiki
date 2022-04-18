@@ -4,6 +4,14 @@ I haven't published to a proper maven repository yet but for now, you can do any
 2. Use the Cursemaven plugin to fetch from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/cooldown-coordinator/files).
 3. Configure your project to download from github [Packages](https://github.com/gniftygnome?tab=packages&repo_name=cooldown-coordinator):
 
+## Dependency or JiJ
+
+If you want to depend on the Cooldown Coordinator jar being separately installed, use just modImplementation:
+```modImplementation "net.gnomecraft:cooldown-coordinator:0.3.0"```
+
+If you want to jar-in-jar Cooldown Coordinator (to distribute it as part of your mod), wrap with include():
+```include(modImplementation("net.gnomecraft:cooldown-coordinator:0.3.0"))```
+
 ## (2) Cursemaven Plugin
 
 Edit your build.grade and set the following (pick an ID from the table below for the last component):
