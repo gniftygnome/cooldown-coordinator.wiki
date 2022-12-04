@@ -43,8 +43,8 @@ repositories {
 dependencies {
     [...]
 
-    // Include Cooldown Coordinator 0.3.0 via cursemaven
-    modImplementation "curse.maven:cooldown-coordinator-594072:3757479"
+    // Include Cooldown Coordinator 0.4.3 via cursemaven
+    modImplementation "curse.maven:cooldown-coordinator-594072:4132610"
 }
 ```
 
@@ -69,6 +69,6 @@ repositories {
 dependencies {
     [...]
 
-    modImplementation "net.gnomecraft:cooldown-coordinator:0.3.0"
+    modImplementation "net.gnomecraft:cooldown-coordinator:0.4.3"
 }
 ```
