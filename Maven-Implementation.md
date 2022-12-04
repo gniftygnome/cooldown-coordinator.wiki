@@ -9,10 +9,10 @@ I haven't published to a proper maven repository yet but for now, you can do any
 All forms of distribution of Cooldown Coordinator are explicitly allowed and intended.  You do not need to ask me first or give any form of credit.  If you feel like letting me know you are using the mod I would love to hear from you.  Likewise if you have any comments or criticisms about it.  My handle on Discord is ```gniftygnome#2324``` or just send an e-mail to ```gnifty@gnomecraft.net```.
 
 If you want to depend on the Cooldown Coordinator jar being separately installed, use just modImplementation:
-```modImplementation "net.gnomecraft:cooldown-coordinator:0.3.0"```
+```modImplementation "net.gnomecraft:cooldown-coordinator:0.4.3"```
 
 If you want to jar-in-jar Cooldown Coordinator (to distribute it as part of your mod), wrap with include():
-```include(modImplementation("net.gnomecraft:cooldown-coordinator:0.3.0"))```
+```include(modImplementation("net.gnomecraft:cooldown-coordinator:0.4.3"))```
 
 ## (2) Cursemaven Plugin
 
