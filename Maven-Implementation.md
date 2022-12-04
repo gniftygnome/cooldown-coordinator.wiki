@@ -19,10 +19,15 @@ If you want to jar-in-jar Cooldown Coordinator (to distribute it as part of your
 Edit your build.grade and set the following (pick an ID from the table below for the last component):
 | Version | Curseforge ID |
 | ----- | ------- |
-| 0.1.0 | 3694114 |
-| 0.2.0 | 3695804 |
-| 0.2.1 | 3697367 |
+| 0.4.3 | 4132610 |
+| 0.4.2 | 3820917 |
+| 0.4.1 | 3798831 |
+| 0.4.0 | 3798796 |
+| 0.3.1 | 3798746 |
 | 0.3.0 | 3757479 |
+| 0.2.1 | 3697367 |
+| 0.2.0 | 3695804 |
+| 0.1.0 | 3694114 |
 
 ```
 repositories {
