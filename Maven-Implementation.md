@@ -1,6 +1,6 @@
 
 You can do either of:
-1. Download the jar from from github [Releases](https://github.com/gniftygnome/cooldown-coordinator/releases) and install it locally.
+1. Download the jar from from [Modrinth](https://modrinth.com/mod/cooldown-coordinator/versions) and install it locally.
 2. Use the [Gnomecraft maven archive](https://maven.gnomecraft.net/releases) in your project's gradle configuration.
 
 ## Dependency or JiJ
